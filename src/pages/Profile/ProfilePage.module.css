@@ -1,0 +1,4 @@
+/* ProfilePage.module.css — skeleton */
+.root  { padding: var(--space-8); }
+.title { font-size: var(--text-2xl); font-weight: var(--font-bold); color: var(--text-primary); margin-bottom: var(--space-3); }
+.sub   { color: var(--text-muted); font-size: var(--text-base); }
